@@ -1,0 +1,36 @@
+{
+ "task": "binary",
+ "model": "vgg16",
+ "augment": false,
+ "raw_pixels": false,
+ "epochs": 10,
+ "max_per_class": null,
+ "image_size": 224,
+ "batch_size": 32,
+ "learning_rate": 0.0001,
+ "split_seed": 123,
+ "train_seed": 1,
+ "n_train": 1600,
+ "trainable_parameters": 6423041,
+ "train_seconds": 3.8,
+ "feature_extraction_seconds": 27.1,
+ "device": "mps",
+ "torch": "2.15.0",
+ "python": "3.14.2",
+ "n_val": 400,
+ "accuracy": 0.955,
+ "precision": 0.9504950495049505,
+ "recall": 0.96,
+ "f1": 0.9552238805970149,
+ "auc": 0.9921750000000001,
+ "confusion_matrix": [
+  [
+   190,
+   10
+  ],
+  [
+   8,
+   192
+  ]
+ ]
+}
