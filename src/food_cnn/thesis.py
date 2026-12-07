@@ -1,6 +1,6 @@
 """Results reported in the thesis, transcribed from its figures.
 
-The thesis trained the same three models in TensorFlow/Keras on Google Colab. It prints a
+The thesis trained the same three models in TensorFlow/Keras. It prints a
 confusion matrix and ROC curves for every model on the validation set (20% of the images).
 The matrices below are copied from those figures, rows = actual class, columns = predicted
 class, in the class order of `config.py`. Accuracies are computed from them; the thesis

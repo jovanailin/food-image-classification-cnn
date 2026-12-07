@@ -117,7 +117,7 @@ def plot_accuracy_comparison(rows: list[dict], ax=None, title: str | None = None
         fig, ax = plt.subplots(figsize=(8, 3.6))
     x = np.arange(len(rows))
     w = 0.38
-    for offset, key, colour, name in ((-w / 2, "thesis", GREY, "thesis (Keras, Colab)"),
+    for offset, key, colour, name in ((-w / 2, "thesis", GREY, "thesis (Keras)"),
                                        (w / 2, "repo", BLUE, "this repository (PyTorch)")):
         values = [r[key] for r in rows]
         bars = ax.bar(x + offset, values, width=w - 0.04, color=colour, label=name)

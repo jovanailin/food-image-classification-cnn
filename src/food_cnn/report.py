@@ -179,7 +179,7 @@ def main() -> None:
     text = "\n".join([
         "# Results", "",
         "Written by `python -m food_cnn.report` from the runs in `reports/runs/`.",
-        "\"Thesis\" columns are the numbers reported in the thesis (Keras, Google Colab): accuracy is",
+        "\"Thesis\" columns are the numbers reported in the thesis (Keras): accuracy is",
         "computed from the confusion matrices printed there, AUC is read from the ROC figures (for the",
         "multiclass task, the mean of the ten per-class AUCs). \"Here\" columns come from the runs in",
         "this repository. Both are measured on a 20% validation split, but not on the same images.",

@@ -9,7 +9,7 @@ three kinds of model on photos of food and compares them:
 - **VGG16 transfer learning**: a network pre-trained on ImageNet, frozen, with a new head.
 
 There are two tasks: **sushi vs cheesecake** (binary) and **ten food classes** (multiclass).
-The thesis ran the experiments in TensorFlow/Keras on Google Colab. This repository implements
+The thesis ran the experiments in TensorFlow/Keras. This repository implements
 the same models in PyTorch as a tested package, reruns the experiments, and puts the numbers
 next to the ones in the thesis.
 
